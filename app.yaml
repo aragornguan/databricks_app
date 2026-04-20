@@ -1,0 +1,10 @@
+command:
+  - gunicorn
+  - app:app
+  - --bind
+  - 0.0.0.0:8000
+  - -w
+  - 2
+env:
+  - name: VOLUME_URI
+    value: /Volumes/datalab/edp/demo
